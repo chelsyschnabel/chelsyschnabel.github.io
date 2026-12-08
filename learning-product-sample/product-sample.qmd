@@ -1,0 +1,327 @@
+---
+title: "Learning Product Sample: Chelsy Schnabel"
+author: "Chelsy Schnabel"
+lang: en
+footer-text: "Chelsy Schnabel · Learning Product Sample · chelsyschnabel.github.io"
+format:
+  typst:
+    pdf-standard: ua-1
+    font-paths: [fonts]
+    template-partials:
+      - template/typst-template.typ
+      - template/typst-show.typ
+    keep-typ: false
+---
+
+<!--
+EDITING NOTES
+- Each "## " heading starts a page. {{< pagebreak >}} separates pages.
+- Numbered lists are callout keys that match the numbered circles on annotated screenshots.
+- Colors and fonts match chelsyschnabel.github.io and live in template/typst-template.typ.
+- Every image needs alt text. The PDF/UA-1 build fails without it.
+- Render with: quarto render product-sample.qmd  (Quarto 1.10 or newer)
+-->
+
+```{=typst}
+#v(0.1in)
+#eyebrow[Learning product sample]
+#block(width: 100%, inset: (top: 12pt, bottom: 2pt), stroke: (top: 2.5pt + pastels.at(0)), {
+  text(font: heading-font, size: 40pt, fill: plum)[Chelsy Schnabel]
+  v(-0.6em)
+  text(size: 14pt, fill: muted)[Curriculum developer and instructional designer]
+})
+#v(0.7em)
+#grid(
+  columns: (1fr, 1fr),
+  column-gutter: 0.4in,
+  [
+    Here are two learning products I have managed from the curriculum side. The first is a self-paced AI literacy course that I took from idea to launch on my own. The second is the developmental math program I led at Indiana State University for five years. For each one, I show the problem, the decisions, how success is measured, and what changed.
+    #v(0.6em)
+    #project-card(
+      [AI Literacy: Learning With AI, Not From It (2026)],
+      "https://canvaslite.instructure.com/courses/24107",
+      [canvaslite.instructure.com/courses/24107 (access on request)],
+      [A three-week, start-anytime Canvas course that teaches college students to use AI as a learning partner. I owned it end to end: definition, content, build, and quality review.],
+      [Product brief · Decision log · Measurement plan · Canvas · WCAG 2.1 AA],
+    )
+    #v(0.5em)
+    #project-card(
+      [Developmental Math Redesign, Indiana State University (2018 to 2023)],
+      none,
+      [Case study in this PDF],
+      [A redesign of required developmental math into blended learning for 350 to 500+ students a year. I led a 5-person team and managed the courseware vendors.],
+      [Agile · ADDIE · UDL · Canvas · LTI courseware · OER · Vendor management],
+    )
+  ],
+  [
+    #block(below: 0.45em, text(size: 12.5pt, weight: "bold", fill: plum)[Where to look])
+    #table(
+      columns: (1.2fr, 1.3fr, auto),
+      table.header([Skill], [Find it in], [Page]),
+      [Product definition and roadmap], [AI literacy product brief and roadmap], [2],
+      [Design decisions and rationale], [Decision log and Course Pacing], [3],
+      [Needs analysis, outcomes, and evaluation], [ISU needs analysis; AI literacy measurement plan], [4 to 5],
+      [Continuous improvement], [ISU course and materials iterations; results], [5, 7],
+      [Partners and vendors], [Vendor grading fix; LTI integrations], [6],
+      [Educator training and adoption], [Coach training; Indiana Computes! and Amplify PD], [5 to 7],
+      [Standards others adopt], [Coach evaluation form; conference presentations], [7],
+      [Accessibility], [WCAG 2.1 AA course pages; this tagged PDF], [3],
+    )
+  ],
+)
+```
+
+{{< pagebreak >}}
+
+`#eyebrow[AI Literacy · Product definition]`{=typst}
+
+## Product Brief: AI Literacy for College Students
+
+::: {layout="[[50,50]]"}
+:::: {}
+| Area | Definition |
+|:-------|:-----------------------------|
+| **Problem** | Students already use AI tools. Used well, AI gives feedback and explains hard ideas. Used poorly, it does their thinking and leaves work they can't explain. |
+| **Users** | College students of any major who start whenever they're ready, and instructors who adopt the course. |
+| **The bet** | A short, repeated cycle (try first, ask for feedback, verify, document) will build habits that carry into other courses. |
+| **Version 1 scope** | Start Here plus two modules, 3 weeks at 2 to 3 hours a week, and 5 graded items. |
+| **Constraints** | Rolling enrollment, no textbook, a free AI account is enough, and WCAG 2.1 AA throughout. |
+| **Grading model** | Process over product: the AI interaction log and peer review are 70% of the grade. |
+
+```{=typst}
+#v(0.5em)
+#image("images/html-page-scenario.png", width: 78%, alt: "Screenshot of the Canvas page Learn: AI as a Learning Partner. Under the heading Same Tool, Two Very Different Results, two students work the same calculus problem: Student A copies an AI answer and later freezes on the exam, while Student B solves it first, checks it with a graphing calculator, and asks AI to explain the reasoning. A quote from Student B follows.")
+#v(0.2em)
+#text(size: 9pt, fill: muted)[A shipped Learn page that opens with a realistic scenario rather than a definition.]
+```
+::::
+
+:::: {}
+### Where it came from
+
+The course grew out of my **AI Literacy Work Samples**: six openly licensed activities in math and computer science, from grades 4 to 5 fractions to undergraduate coding, each with an instructor rubric and student self-evaluation. The course takes the same core idea, AI as a learning partner, and packages it for a general college audience.
+
+### Roadmap
+
+```{=typst}
+#flow((
+  ([Shipped: v1], [Start Here, Modules 1 and 2, Course Pacing, practice checks, and rubrics]),
+  ([Next], [Short captioned videos for each Learn page, with storyboards already written]),
+  ([Later], [Run a pilot cohort and measure it against the plan on page 4]),
+), height: 1.15in)
+```
+
+```{=typst}
+#v(0.6em)
+#text(size: 9.5pt, fill: muted)[Work Samples repository: #link("https://github.com/chelsyschnabel/AI_Literacy_Samples")[github.com/chelsyschnabel/AI_Literacy_Samples] (CC BY 4.0)]
+
+```
+::::
+:::
+
+{{< pagebreak >}}
+
+`#eyebrow[AI Literacy · Decision log]`{=typst}
+
+## Key Decisions and Why I Made Them
+
+::: {layout="[[56,44]]"}
+:::: {}
+| Decision | Why |
+|:------------|:-------------------------------|
+| **Course Pacing, not fixed due dates** | Learners start anytime, so each gets a personal schedule from their enrollment date. Adopting schools can switch to fixed dates. |
+| **Seeded discussions** | With rolling enrollment, early learners may have no classmates. Pinned sample posts mean there is always something to respond to. |
+| **Learn, Practice, Reflect in every module** | A predictable structure lowers cognitive load and supports UDL, with ideas in text, tables, visuals, and worked examples. |
+| **Modules unlock in order** | Requirements and prerequisites keep learners from reaching content before its foundation. |
+| **Unlimited practice attempts** | Answer-specific feedback turns mistakes into learning, and a 4 of 5 score unlocks the next item. |
+| **Accessibility as a requirement** | Pages are coded in HTML with ordered headings, table captions, alt text, and checked color contrast. |
+::::
+
+:::: {}
+```{=typst}
+#align(center, image("images/annotated/course-pacing.png", width: 100%, alt: "Screenshot of the Canvas Default Course Pace for AI Literacy. A summary shows a start date of Wednesday, November 25, 2026, an end date of Wednesday, December 16, 2026, 5 assignments, and a time to complete of 3 weeks, 1 day. Items are grouped by module with a Days field and due date for each: Orientation Quiz 3 days; Module 1 Practice Check 3 days; AI Interaction Log and Reflection 8 days; Module 2 Practice Check 3 days; Peer Review Discussion: Prompt Makeover 4 days. Numbered callouts mark the calculated dates, the Days field, and the total time."))
+#v(0.2em)
+#text(size: 9pt, fill: muted)[Course Pacing in practice: #badge(1) dates are calculated from enrollment, #badge(2) days are sized to each item's workload, and #badge(3) the whole course fits in 3 weeks.]
+```
+::::
+:::
+
+{{< pagebreak >}}
+
+`#eyebrow[AI Literacy · Goals and metrics]`{=typst}
+
+## Measuring Whether It Lands
+
+::: {layout="[[50,50]]"}
+:::: {}
+The course hasn't run with a cohort yet, so this is the plan I would hold it to in a pilot. Most signals come from features already built into the course. Module requirements, practice checks, and rubric criteria all produce data in Canvas without extra tooling.
+
+| Signal | What I'd track | Source |
+|:-------|:------------------------|:----------|
+| Adoption | Enrollments and Start Here completion | Canvas enrollments, orientation quiz |
+| Usage | Module items completed on pace | Module requirements, Course Pacing |
+| Retention | Learners who finish Module 2 | Peer review discussion |
+| Learning | First-attempt practice scores; rubric scores for verification and documentation | New Quizzes, rubric |
+| Satisfaction | End-of-course survey (to be added) | Survey |
+
+The most important signal for this product is the rubric's **Verification** criterion. It shows whether learners actually check AI output against an independent source, which is the habit the course is built to change.
+::::
+
+:::: {}
+```{=typst}
+#align(center, image("images/rubric.png", width: 100%, alt: "Screenshot of the Canvas rubric for the AI Interaction Log and Reflection, worth 100 points. Five criteria are each worth 20 points with four rating levels: Independent first attempt, Prompting and tool choice, Verification, Transparent documentation, and Reflection. Verification at the Complete level reads: Checks important claims with an independent source and explains what was found."))
+#v(0.5em)
+#align(center, image("images/quiz-feedback-q1.png", width: 100%, alt: "Screenshot of a submitted practice check question asking whether an AI use supports or replaces learning. The answer Replaces learning is marked wrong, the correct answer Supports learning is shown, and feedback reads: Take another look. Maya wrote it first and asked only for feedback, which keeps her in charge."))
+#v(0.2em)
+#text(size: 9pt, fill: muted)[Rubric criteria and answer-specific quiz feedback both double as measurement tools.]
+```
+::::
+:::
+
+{{< pagebreak >}}
+
+`#eyebrow[Indiana State University · Product case study]`{=typst}
+
+## Developmental Math Redesign, 2018 to 2023
+
+::: {layout="[[40,60]]"}
+:::: {}
+As Assistant Director of Developmental Mathematics, I owned the program's required developmental math courses. My charge was to redesign them as blended learning. The redesign started with a needs analysis of where students were getting stuck and what each major required.
+
+```{=typst}
+#factbox[
+  #grid(columns: (auto, 1fr), column-gutter: 1em, row-gutter: 0.55em,
+    [*Scale*], [350 to 500+ students a year],
+    [*Team*], [5-person curriculum team, run with Agile],
+    [*Methods*], [ADDIE for the process, UDL for the design],
+    [*Platform*], [Canvas (rebuilt during the Blackboard migration) with courseware connected through LTI],
+    [*Vendors*], [Pearson MyMathLab, Knewton Alta, Hawkes, Cengage],
+    [*People*], [Mentored 4+ educators and 30+ coaches],
+  )
+]
+```
+
+I also mentored the instructors and student coaches who taught and supported the courses, so each product change came with training for the adults delivering it.
+::::
+
+:::: {}
+### Iterating on course structure
+
+```{=typst}
+#flow((
+  ([Before], [Two sequential developmental courses]),
+  ([Merged], [Combined into one course]),
+  ([Refined], [Reworked into two courses matched to different major tracks]),
+))
+```
+
+### Iterating on student materials cost
+
+```{=typst}
+#flow((
+  ([Pearson MyMathLab], [Over \$200 a semester]),
+  ([Lower-cost MyMathLab], [About \$125]),
+  ([Knewton Alta], [\$44 for two years]),
+  ([Team-built OER], [No required cost (calculator recommended)]),
+), height: 1.05in)
+#v(0.4em)
+#text(size: 9.5pt, fill: muted)[Pass rates held or improved at each step, so each cost cut was a change students didn't pay for in learning.]
+```
+
+### Platform migration
+
+When ISU moved from Blackboard to Canvas, I rebuilt the developmental math courses in Canvas, including one course built new in 2021. I coordinated with campus IT to bring Knewton Alta into Canvas through LTI.
+::::
+:::
+
+{{< pagebreak >}}
+
+`#eyebrow[Indiana State University · Discovery and vendor partnership]`{=typst}
+
+## Fixing a Grading Problem at the Source
+
+::: {layout="[[50,50]]"}
+:::: {}
+### The signal
+
+Support tickets about courseware grading kept coming in. Students were getting marked wrong for correct work, and sometimes right for work that wasn't finished.
+
+### What I found
+
+The vendor's problems were built by engineers, not teachers, and the grading settings didn't match what each problem was meant to assess.
+
+- **Strict answer keys** rejected correct answers written in an equivalent form.
+- **"Accept all equivalent forms"** went too far the other way and accepted unsimplified radicals on problems that were teaching simplification.
+
+### What I did
+
+I compiled evidence across course sections, with specific problems, student answers, and the outcome each should have had. Then I worked through it with the vendor until the grading matched the intent of each problem.
+::::
+
+:::: {}
+```{=typst}
+#v(0.2in)
+#grid(columns: (1fr, 1fr), column-gutter: 10pt, rows: 1.2in,
+  stat([98%], [fewer support tickets after the grading fixes]),
+  stat([4], [courseware platforms connected to Canvas through LTI over the program's life]),
+)
+```
+
+### What I took from it
+
+A learning product can be sound and still fail in the classroom if the tooling doesn't match the intent. Improvement only works when partners get evidence in a form they can act on. A survey score or a support ticket tells you something is wrong, but not what to change. The vendor could fix the grading once I showed specific problems, student answers, and the outcome each should have had.
+
+### More discovery work
+
+As a **Knewton Advisory Board** member (2020 to 2021), I reviewed statistics and precalculus content for Knewton Alta and contributed to user research and curriculum map evaluation.
+
+```{=typst}
+#v(0.4em)
+#factbox[
+  #text(size: 12.5pt, weight: "bold", fill: plum)[Professional learning for K-12 teachers]
+  #v(0.3em)
+  As a co-instructor for *Indiana Computes!*, Indiana's statewide initiative to prepare teachers to teach computer science, I co-facilitated professional learning on the state CS standards and taught 20+ educators directly (2020, remote).
+  #v(0.3em)
+  At Amplify, I also facilitated professional learning for a 15-person curriculum team, including Desmos and Polypad.
+]
+```
+::::
+:::
+
+{{< pagebreak >}}
+
+`#eyebrow[Indiana State University · Results]`{=typst}
+
+## Results and What I Bring
+
+```{=typst}
+#grid(columns: (1fr, 1fr, 1fr, 1fr), column-gutter: 10pt, rows: 1.15in,
+  stat([\$200+ → \$0], [required course materials cost per student; a scientific calculator was recommended but optional]),
+  stat([Held or up], [pass rates through every materials change]),
+  stat([98%], [fewer courseware support tickets]),
+  stat([350 to 500+], [students a year in the redesigned courses]),
+)
+#v(0.6em)
+```
+
+::: {layout="[[50,50]]"}
+:::: {}
+### How I work on a learning product
+
+- **Start with evidence.** Support tickets and section-by-section results showed me where the product broke and what to fix first.
+- **Ship, measure, and adjust.** The course structure changed twice and the materials changed three times. Each change was held to the same bar: pass rates couldn't drop.
+- **Bring partners in early.** Vendors, campus IT, and the curriculum team all shaped the product. I made sure each one had the evidence they needed to act.
+- **Train the adults who deliver it.** A product change isn't done until the instructors and coaches teaching and supporting it are ready.
+- **Set standards others can use.** I created the evaluation form that the program's educators and I used to evaluate student coaches. I also shared our OER and tutor training approaches at state and national conferences so other programs could adapt them.
+::::
+
+:::: {}
+### What I bring
+
+A habit of running every cycle as a chance to improve. At ISU, I treated the developmental math program as an ongoing improvement cycle. I changed the course structure twice and the materials three times, and measured each change against the same bar.
+
+Educator training runs through all of my work. I mentored the 4+ educators and 30+ coaches who taught and supported the ISU courses, co-facilitated CS standards professional learning for 20+ educators through Indiana Computes!, and facilitated professional learning for a 15-person curriculum team at Amplify.
+
+I also bring experience working with partners, from courseware vendors and campus IT at ISU to the product and project managers I partnered with on state-customized math lessons at Amplify. My subject strengths are math and computer science, from developmental algebra to introductory Python.
+::::
+:::
