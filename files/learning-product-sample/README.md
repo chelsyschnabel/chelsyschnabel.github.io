@@ -11,16 +11,19 @@ The design matches my portfolio site, [chelsyschnabel.github.io](https://chelsys
 
 The PDF is a tagged PDF/UA-1 document. Every screenshot has alt text, headings and tables are tagged, the document language and title are set, and every text color meets WCAG AA contrast. The build stops if an image is missing alt text.
 
-## Build it yourself
+## How it gets built
 
-1. Install [Quarto](https://quarto.org) 1.10 or newer. It bundles Typst 0.14, which writes tagged PDFs.
-2. From this folder, run:
+You don't need to build it. On every push to `main`, the site's GitHub Actions workflow runs `scripts/build-for-site.sh`, which renders this folder's Quarto source to `files/Schnabel_Learning_Product_Sample.pdf` and draws the page images in `assets/sample/`. The portfolio's download link always serves that build.
 
-   ```
-   quarto render product-sample.qmd
-   ```
+To check a change before pushing, from the top of the repo run:
 
-3. The output is `product-sample.pdf`.
+```
+bash files/learning-product-sample/scripts/build-for-site.sh
+```
+
+It needs [Quarto](https://quarto.org) 1.10 or newer (it bundles Typst 0.14, which writes tagged PDFs), `pdftoppm` from poppler-utils, and `cwebp` from webp. To render only the PDF, run `quarto render product-sample.qmd` in this folder; the output is `product-sample.pdf`.
+
+The portfolio card shows one image per page for 7 pages. If the PDF gains or loses a page, update the "Page by page" list in `index.html` to match.
 
 ## What's where
 
@@ -34,6 +37,7 @@ The PDF is a tagged PDF/UA-1 document. Every screenshot has alt text, headings a
 | `scripts/annotate.py` | Redraws the callout circles. Edit the coordinates, then run `python3 scripts/annotate.py` (needs Pillow). |
 | `scripts/stitch.py` | Joins two scrolled screenshots into one tall image |
 | `fonts/` | Architects Daughter, Atkinson Hyperlegible Next, and Atkinson Hyperlegible Mono, all under the SIL Open Font License (see `fonts/licenses/`) |
+| `scripts/build-for-site.sh` | Renders the PDF and page images for the portfolio site (run by GitHub Actions) |
 
 ## Tailoring for a specific application
 

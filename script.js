@@ -43,7 +43,8 @@
   buttons.forEach(function (b) { b.addEventListener("click", function () { apply(b.getAttribute("data-filter")); }); });
 
   // Open links to other sites and PDFs in a new tab, and tell screen reader users it will.
-  document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(function (a) {
+  // Download links (with the download attribute) save the file instead, so they are skipped.
+  document.querySelectorAll('a[href^="http"], a[href*=".pdf"]:not([download])').forEach(function (a) {
     a.target = "_blank";
     a.rel = "noopener noreferrer";
     var note = document.createElement("span");

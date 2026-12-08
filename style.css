@@ -245,6 +245,35 @@ main section { padding-block: 1.25rem 1.5rem; }
 .card details ul { margin: 0; padding-left: 1.2rem; }
 .empty { color: var(--muted); font-style: italic; }
 
+/* Featured sample: spans both columns, cover page on the left */
+.card.featured {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 0.9rem 1.6rem;
+}
+.featured-body { display: grid; gap: 0.7rem; align-content: start; min-width: 0; }
+.cover { display: block; align-self: start; }
+.cover img, .thumbs img {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--rule); border-radius: 8px;
+  box-shadow: 0 4px 12px -6px rgba(74, 61, 92, 0.4);
+  background: #fff;
+}
+.cover img { transform: rotate(-1deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .cover img, .thumbs img { transition: transform 0.2s ease; }
+  .cover:hover img { transform: rotate(0deg) scale(1.02); }
+  .thumbs a:hover img { transform: translateY(-3px); }
+}
+@media (prefers-reduced-motion: reduce) { .cover img { transform: none; } }
+.card.featured .pages { grid-column: 1 / -1; }
+.thumbs {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem; margin: 0; padding: 0; list-style: none;
+}
+.thumbs a { display: grid; gap: 0.35rem; text-decoration: none; color: var(--ink); font-size: var(--step--1); line-height: 1.3; }
+.thumbs a:hover span { text-decoration: underline; }
+
 /* ---------- Skills ---------- */
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem 2.5rem; }
 .skills h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; margin-bottom: 0.4rem; }
@@ -291,6 +320,9 @@ footer p { margin: 0; max-width: 44rem; }
   .notes { grid-template-columns: 1fr; }
   .about-grid { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr; }
+  .card.featured { grid-template-columns: 1fr; }
+  .cover { max-width: 26rem; }
+  .thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
   .job, .degrees li { grid-template-columns: 1fr; gap: 0.3rem; }
   .topbar { position: static; }
   .topbar .wrap { justify-content: flex-start; }

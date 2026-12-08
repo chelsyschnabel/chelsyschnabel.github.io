@@ -1,0 +1,7 @@
+# Built by GitHub Actions on every push (see .github/workflows/deploy.yml)
+files/Schnabel_Learning_Product_Sample.pdf
+assets/sample/
+
+# Leftovers from rendering the sample by hand
+.quarto/
+files/learning-product-sample/product-sample.pdf

@@ -4,20 +4,11 @@ My portfolio site, in plain HTML, CSS, and JavaScript with no build step. Edit t
 
 ## Publish on GitHub Pages
 
-1. On GitHub, create a new **public** repository named `chelsyschnabel.github.io`. Using that exact name makes the site live at https://chelsyschnabel.github.io.
-2. Upload everything in this folder (`index.html`, `style.css`, `script.js`, `README.md`, `assets/`, `files/`), either with "Add file > Upload files" on the repo page or with git:
+The site is published by a GitHub Actions workflow (`.github/workflows/deploy.yml`). On every push to `main` it renders the Learning Product Sample PDF from its Quarto source, draws the page images for its card, and publishes the site. Nothing to build by hand.
 
-   ```
-   git init
-   git add .
-   git commit -m "Portfolio site"
-   git branch -M main
-   git remote add origin https://github.com/chelsyschnabel/chelsyschnabel.github.io.git
-   git push -u origin main
-   ```
+One-time setup: in the repo, open **Settings > Pages**, and under "Build and deployment" set **Source** to **GitHub Actions**.
 
-3. In the repo, open **Settings > Pages**. Under "Build and deployment," choose **Deploy from a branch**, then pick `main` and `/ (root)`, and save.
-4. Wait a minute or two, then open https://chelsyschnabel.github.io.
+To watch a build, or to rerun one, open the **Actions** tab. A build takes about two minutes. If it fails, the live site keeps the last version that worked.
 
 ## What's where
 
@@ -26,6 +17,8 @@ My portfolio site, in plain HTML, CSS, and JavaScript with no build step. Edit t
 - `script.js`: the skills list (edit tools and levels there), the level filter, and the new-tab links.
 - `assets/headshot.jpg`: the portrait.
 - `files/`: downloadable files (High Low teacher edition and card decks, and the MATH 252 course plan).
+- `files/learning-product-sample/`: the Quarto source for the Learning Product Sample (see its README). Edit `product-sample.qmd` and push; the workflow builds `files/Schnabel_Learning_Product_Sample.pdf` and the page images in `assets/sample/`. Those two are build output, so they are not stored in the repo.
+- `.github/workflows/deploy.yml`: the build-and-publish workflow.
 
 ## Adding a work sample
 
