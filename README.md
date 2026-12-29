@@ -16,6 +16,7 @@ To watch a build, or to rerun one, open the **Actions** tab. A build takes about
 - `style.css`: colors, fonts, and layout. The color palette and the two fonts are at the top.
 - `script.js`: the skills list (edit tools and levels there), the level filter, and the new-tab links.
 - `assets/headshot.jpg`: the portrait.
+- `high-low-case-study.html`, `case-study.css`, `case-study.js`: the High Low product case study page. It loads `style.css` first, then `case-study.css`. Its Jira screenshots are in `assets/case-study/` (`.webp` on the page, `.png` for the full-size links).
 - `files/`: downloadable files (High Low teacher edition and card decks, and the MATH 252 course plan).
 - `files/learning-product-sample/`: the Quarto source for the Learning Product Sample (see its README). Edit `product-sample.qmd` and push; the workflow builds `files/Schnabel_Learning_Product_Sample.pdf` and the page images in `assets/sample/`. Those two are build output, so they are not stored in the repo.
 - `.github/workflows/deploy.yml`: the build-and-publish workflow.

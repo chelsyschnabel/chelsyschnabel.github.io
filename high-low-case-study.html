@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>High Low Product Case Study | Chelsy Schnabel</title>
+<meta name="description" content="Product case study by Chelsy Schnabel: High Low, a grade 7 probability card game unit, planned as a product with a spec, success metrics, an A/B test plan, a roadmap and a teacher research plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Architects+Daughter&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="name" href="index.html">Chelsy Schnabel</a>
+    <nav aria-label="Case study sections">
+      <ul class="tabs">
+        <li><a class="t1" href="#summary">Summary</a></li>
+        <li><a class="t2" href="#spec">Spec</a></li>
+        <li><a class="t3" href="#metrics">Metrics</a></li>
+        <li><a class="t4" href="#roadmap">Roadmap</a></li>
+        <li><a class="t5" href="#research">Research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="cs-intro">
+        <a class="back" href="index.html#work">Back to work samples</a>
+        <h1>High Low, planned as a product</h1>
+        <p class="role">Product case study · Grade 7 probability unit</p>
+        <p>High Low is my card game of choice when teaching probability and introductory programming concepts. This page treats my probability build of High Low the way a product manager would: the problem it solves, who it's for, what I decided and why, how I'd measure it, and what comes next.</p>
+        <p class="honest">High Low is real and partly built. No pilot has run yet, so every target, sample size and test on this page is a plan or a hypothesis, not a result. Nothing here reports student data.</p>
+      </div>
+      <figure class="deal">
+        <svg viewBox="0 0 400 240" role="img" aria-labelledby="deal-title deal-desc">
+          <title id="deal-title">One round of High Low</title>
+          <desc id="deal-desc">The dealer flips a 3 from a deck of cards 1 through 9. Of the 8 cards left, 2 are lower (1 and 2) and 6 are higher (4 through 9), so calling higher is the better bet, 6 of 8.</desc>
+          <rect class="cardface big" x="20" y="24" width="96" height="134" rx="10"/>
+          <circle class="mark" cx="37" cy="41" r="8"/>
+          <text class="num" x="68" y="112" font-size="60">3</text>
+          <text class="lbl" x="68" y="184" font-size="17">Dealer flips</text>
+
+          <rect class="cardface" x="150" y="24" width="34" height="46" rx="6"/>
+          <text class="num" x="167" y="54" font-size="18">1</text>
+          <rect class="cardface" x="192" y="24" width="34" height="46" rx="6"/>
+          <text class="num" x="209" y="54" font-size="18">2</text>
+          <text class="lbl" x="300" y="53" font-size="17">2 lower</text>
+
+          <rect class="cardface up" x="150" y="96" width="34" height="46" rx="6"/>
+          <text class="num" x="167" y="126" font-size="18">4</text>
+          <rect class="cardface up" x="192" y="96" width="34" height="46" rx="6"/>
+          <text class="num" x="209" y="126" font-size="18">5</text>
+          <rect class="cardface up" x="234" y="96" width="34" height="46" rx="6"/>
+          <text class="num" x="251" y="126" font-size="18">6</text>
+          <rect class="cardface up" x="276" y="96" width="34" height="46" rx="6"/>
+          <text class="num" x="293" y="126" font-size="18">7</text>
+          <rect class="cardface up" x="318" y="96" width="34" height="46" rx="6"/>
+          <text class="num" x="335" y="126" font-size="18">8</text>
+          <rect class="cardface up" x="360" y="96" width="34" height="46" rx="6"/>
+          <text class="num" x="377" y="126" font-size="18">9</text>
+          <path class="brace" d="M 150 154 L 150 160 L 394 160 L 394 154"/>
+          <text class="lbl" x="272" y="182" font-size="17">6 higher</text>
+
+          <text class="lbl" x="200" y="226" font-size="21">Better call: higher, 6 of 8</text>
+        </svg>
+        <figcaption>Every chance is a choice. The dealer's card is marked with a circle.</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <h2 class="sr-only">Where High Low stands</h2>
+      <ul class="notes">
+        <li class="note n1"><span class="note-title">My role</span><span class="note-sub">Product owner and designer</span></li>
+        <li class="note n2"><span class="note-title">Classroom unit</span><span class="note-sub">9 lessons · In progress</span></li>
+        <li class="note n3"><span class="note-title">Pilot</span><span class="note-sub">Not run yet · Planned</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <section id="summary" class="folder c1" aria-labelledby="summary-h">
+    <div class="wrap">
+      <h2 class="tab" id="summary-h">The short version</h2>
+      <div class="panel stack-y">
+        <div class="duo">
+          <div class="block">
+            <h3>Problem</h3>
+            <p>My working hypothesis: probability lessons usually ask students to compute the chances of something they have no use for, or use materials they are unfamiliar with. In High Low, the dealer flips a card 1 to 9 and the player calls higher or lower, so each probability becomes a choice with a payoff students can see, without the focus being on unfamiliar materials.</p>
+            <p>Teachers also need lessons that fit one class day, still work when classes skip days, and print cleanly on school printers.</p>
+          </div>
+          <div class="block">
+            <h3>Users</h3>
+            <ul>
+              <li><strong>Grade 7 math teachers</strong> (primary), teaching in person with Amplify Desmos Classroom.</li>
+              <li><strong>Students in grades 6 to 8,</strong> playing in pairs with card decks, then on Desmos screens.</li>
+              <li><strong>Community college instructors</strong> teaching online courses like Quantitative Reasoning.</li>
+              <li><strong>Teachers adding programming,</strong> with optional Scratch and Python days.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3>What I decided and why</h3>
+        </div>
+        <ol class="decisions">
+          <li class="wide"><strong>Use a simple deck numbered 1 to 9, not standard playing cards.</strong> Many students aren't familiar with a standard deck, so cards numbered 1 to 9 keep the focus completely on the probability. Teachers often have to provide materials like this themselves, and printing cards is cheaper than buying enough decks for a whole class, with laminators and paper cutters usually available at school. The same cards can also be reused for other games, like ratio or expression games.</li>
+          <li><strong>Build the classroom unit first.</strong> Its game design, simulations and teacher materials feed every other version, and it's the version closest to done.</li>
+          <li><strong>Measure the decision, not the calculation.</strong> The metric I'd own is decision accuracy: does the student make the better call and back it with evidence?</li>
+          <li><strong>One class day per lesson, with a build-back.</strong> Each lesson opens by bringing back the last one, because classes don't always meet on back-to-back days.</li>
+          <li><strong>Tell decks apart by shape, not color.</strong> A circle marks the dealer deck and a triangle the player deck, so the game works for students who can't rely on color and on black and white printers.</li>
+          <li><strong>Keep coding optional.</strong> Programming extensions follow lessons 2, 4 and 7, and never block finishing the unit.</li>
+          <li><strong>Say no to some good ideas for now.</strong> Grading tools, an LMS integration and adaptive hints stay out of the first release so the core lessons ship.</li>
+        </ol>
+
+        <div class="block">
+          <h3>Where it stands</h3>
+        </div>
+        <dl class="status">
+          <div>
+            <dt>Built</dt>
+            <dd><ul>
+              <li>Python, R and Scratch versions, public on GitHub</li>
+              <li>A probability version I used in my college Quantitative Reasoning course</li>
+            </ul></dd>
+          </div>
+          <div>
+            <dt>In progress</dt>
+            <dd><ul>
+              <li>9-lesson Amplify Desmos Classroom unit, with lessons 1 and 2 drafted</li>
+              <li>Teacher and student editions</li>
+              <li>A Desmos Notebook version for online courses</li>
+              <li>A teacher PD course in Articulate Rise and Storyline</li>
+            </ul></dd>
+          </div>
+          <div>
+            <dt>Planned</dt>
+            <dd><ul>
+              <li>Teacher interviews</li>
+              <li>An A/B test of the reflection screens</li>
+              <li>Coding extensions</li>
+            </ul></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spec -->
+  <section id="spec" class="folder c2" aria-labelledby="spec-h">
+    <div class="wrap">
+      <h2 class="tab" id="spec-h">Product spec</h2>
+      <div class="panel stack-y">
+        <div class="block">
+          <p>The first release is a 9-lesson Amplify Desmos Classroom unit for grade 7, with printable student and teacher editions, that teaches probability through a game where every chance is a decision.</p>
+        </div>
+
+        <div class="duo">
+          <div class="block">
+            <h3>Goals</h3>
+            <ol>
+              <li>Students use probability to make a call and explain why it's the better bet.</li>
+              <li>A teacher can run any lesson with only the teacher edition and printed materials.</li>
+              <li>One game design serves in-person, online and programming classes without starting over.</li>
+            </ol>
+          </div>
+          <div class="block">
+            <h3>Not goals for this release</h3>
+            <ul>
+              <li>Grading tools</li>
+              <li>An LMS integration</li>
+              <li>Adaptive hints</li>
+              <li>Making the coding extensions required</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3>Scope</h3>
+        </div>
+        <div class="tbl-wrap">
+          <table class="stack">
+            <thead><tr><th scope="col">Area</th><th scope="col">In the first release</th><th scope="col">Left out for now</th></tr></thead>
+            <tbody>
+              <tr><td data-l="Area">Lessons</td><td data-l="In">9 one-day lessons in Amplify Classroom</td><td data-l="Out">A full-length Notebook course</td></tr>
+              <tr><td data-l="Area">Print</td><td data-l="In">Student editions, teacher editions, scorecards, card decks</td><td data-l="Out">Color printing, custom art per lesson</td></tr>
+              <tr><td data-l="Area">Simulations</td><td data-l="In">Class results compared with many simulated rounds</td><td data-l="Out">Live class leaderboards</td></tr>
+              <tr><td data-l="Area">Programming</td><td data-l="In">Optional extensions after lessons 2, 4 and 7, plus a challenge after lesson 9</td><td data-l="Out">Required coding days</td></tr>
+              <tr><td data-l="Area">Standards</td><td data-l="In">Grade 7 probability; lessons 7 and 9 meet S-CP.5 and S-MD.7(+)</td><td data-l="Out">Alignment to state frameworks beyond these</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="block">
+          <h3>Requirements</h3>
+          <p>Priorities use Must, Should and Could.</p>
+        </div>
+        <div class="tbl-wrap">
+          <table class="stack">
+            <thead><tr><th scope="col">#</th><th scope="col">Requirement</th><th scope="col">Priority</th></tr></thead>
+            <tbody>
+              <tr><td class="req">R1</td><td data-l="Requirement">Each lesson fits one class day and runs Warm-up, Activities, Synthesis, Reflection</td><td data-l="Priority"><span class="pri must">Must</span></td></tr>
+              <tr><td class="req">R2</td><td data-l="Requirement">Each activity uses one Illustrative Mathematics instructional routine where possible</td><td data-l="Priority"><span class="pri must">Must</span></td></tr>
+              <tr><td class="req">R3</td><td data-l="Requirement">Each lesson opens with a short build-back, so it works when classes don't meet on back-to-back days</td><td data-l="Priority"><span class="pri must">Must</span></td></tr>
+              <tr><td class="req">R4</td><td data-l="Requirement">Any pair of students can follow the same instructions in every round</td><td data-l="Priority"><span class="pri must">Must</span></td></tr>
+              <tr><td class="req">R5</td><td data-l="Requirement">Color is never the only way to tell things apart, and every graph has alt text</td><td data-l="Priority"><span class="pri must">Must</span></td></tr>
+              <tr><td class="req">R6</td><td data-l="Requirement">Printables use black text and the Ubuntu font, and student worksheets carry no links</td><td data-l="Priority"><span class="pri must">Must</span></td></tr>
+              <tr><td class="req">R7</td><td data-l="Requirement">Dealer and player decks are told apart by shape, a circle and a triangle</td><td data-l="Priority"><span class="pri must">Must</span></td></tr>
+              <tr><td class="req">R8</td><td data-l="Requirement">Students compare their class results with hundreds of simulated rounds</td><td data-l="Priority"><span class="pri should">Should</span></td></tr>
+              <tr><td class="req">R9</td><td data-l="Requirement">Example numbers avoid ones that distract middle schoolers</td><td data-l="Priority"><span class="pri should">Should</span></td></tr>
+              <tr><td class="req">R10</td><td data-l="Requirement">Coding extensions stay optional and never block finishing the unit</td><td data-l="Priority"><span class="pri should">Should</span></td></tr>
+              <tr><td class="req">R11</td><td data-l="Requirement">The Notebook version runs online with no instructor grading</td><td data-l="Priority"><span class="pri could">Could</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="duo">
+          <div class="block">
+            <h3>Dependencies</h3>
+            <ul>
+              <li><strong>Amplify Desmos Classroom:</strong> buttons, tables and simulations in the activity builder, and the teacher dashboard for student responses.</li>
+              <li><strong>Desmos Notebook:</strong> two half-width columns, no data-table item, and students need a free Desmos account to save a copy.</li>
+              <li><strong>Canva</strong> for printables, and <strong>Scratch</strong> and <strong>Python</strong> for the extensions.</li>
+            </ul>
+          </div>
+          <div class="block">
+            <h3>Risks and open questions</h3>
+            <ul>
+              <li>Pooling class results on the comparison screen hasn't been tested with real students yet.</li>
+              <li>Reflection screens haven't been tested on phones or with a screen reader.</li>
+              <li>Should the lessons be published openly, or kept for a pilot first?</li>
+              <li>How will Notebook students take notes they can tell apart from the lesson text? The current plan is a note sheet plus marked note spots.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics -->
+  <section id="metrics" class="folder c3" aria-labelledby="metrics-h">
+    <div class="wrap">
+      <h2 class="tab" id="metrics-h">Success metrics and test plan</h2>
+      <div class="panel stack-y">
+        <div class="callout">
+          <p class="big-label">Decision accuracy</p>
+          <p>The share of students who make the better call and back it with evidence. It's the metric I'd own, and every other metric explains why it moves. All targets below are starting hypotheses to revise after the first classes, not results.</p>
+        </div>
+
+        <div class="tbl-wrap">
+          <table class="stack">
+            <thead><tr><th scope="col">Metric</th><th scope="col">Kind</th><th scope="col">How it's measured</th><th scope="col">Starting target</th></tr></thead>
+            <tbody>
+              <tr><td data-l="Metric"><strong>Decision accuracy</strong></td><td data-l="Kind">Primary</td><td data-l="Measured by">Synthesis answers in lessons 1 and 2: picks the better call and cites the cards left</td><td data-l="Target">75% of students</td></tr>
+              <tr><td data-l="Metric"><strong>Stopping-early insight</strong></td><td data-l="Kind">Primary, lesson 2</td><td data-l="Measured by">On the "Does stopping early help?" screen, says stopping after 3 wins barely changes the win rate and points to the simulation</td><td data-l="Target">60% of students</td></tr>
+              <tr><td data-l="Metric"><strong>Lesson completion</strong></td><td data-l="Kind">Engagement</td><td data-l="Measured by">Students who reach the Synthesis screen within the class day, from the teacher dashboard</td><td data-l="Target">80% of students</td></tr>
+              <tr><td data-l="Metric"><strong>Reflection completion</strong></td><td data-l="Kind">Engagement</td><td data-l="Measured by">Students who answer both reflection rows</td><td data-l="Target">85% of students</td></tr>
+              <tr><td data-l="Metric"><strong>Teacher reuse</strong></td><td data-l="Kind">Adoption</td><td data-l="Measured by">Teachers who run lesson 1 and go on to lesson 3 or later within a month, from a follow-up form</td><td data-l="Target">Half of teachers</td></tr>
+              <tr><td data-l="Metric"><strong>Prep time</strong></td><td data-l="Kind">Teacher experience</td><td data-l="Measured by">Minutes a teacher reports spending to get one lesson ready</td><td data-l="Target">15 minutes or less</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="duo">
+          <div class="block">
+            <h3>Guardrails</h3>
+            <p>So a gain in one place doesn't hide a cost somewhere else: lessons that run past the class day (under 1 in 5), printing problems teachers report, and accessibility problems left open (none).</p>
+          </div>
+          <div class="block">
+            <h3>How I'd use them</h3>
+            <p>Review after each lesson. Low completion means a lesson is too long, so cut a screen before adding help. Low accuracy with high completion means students finish without understanding, so look at the most common wrong answer and change the warm-up or the synthesis question that leads to it.</p>
+          </div>
+        </div>
+
+        <article class="test" aria-labelledby="ab-h">
+          <h3 id="ab-h">A/B test: interactive reflection vs. text prompts</h3>
+          <dl>
+            <div><dt>Question</dt><dd>Does the interactive reflection graph (tap a bar for understanding, tap a face for feelings) get more students to reflect than plain text prompts, without losing written reflection?</dd></div>
+            <div><dt>Hypothesis</dt><dd>The tap version raises reflection completion, because it takes one tap per row and almost no scrolling.</dd></div>
+            <div><dt>Versions</dt><dd><ul>
+              <li><strong>A (current):</strong> interactive graph with one choice per row and a highlight on the choice.</li>
+              <li><strong>B (control):</strong> the same two questions as multiple choice, with the same optional write-in prompt.</li>
+            </ul></dd></div>
+            <div><dt>How students are assigned</dt><dd>Amplify Classroom shows the same activity to everyone with a class code, so assignment is by class section, not by student. A teacher with several sections gives A to half and B to the other half for lesson 1, then swaps for lesson 2, so a strong section can't favor one version.</dd></div>
+            <div><dt>Metrics</dt><dd><ul>
+              <li><strong>Primary:</strong> reflection completion, both rows answered.</li>
+              <li><strong>Secondary:</strong> share of students who also write in the optional prompt.</li>
+              <li><strong>Guardrail:</strong> lesson completion stays within 5 points between versions.</li>
+            </ul></dd></div>
+            <div><dt>Size</dt><dd>To detect completion rising from 70% to 85% with the usual 80% power, I'd need about 120 students per version if students were assigned one at a time. Assigning whole sections needs more, so I'd plan on at least 6 sections per version, across more than one teacher.</dd></div>
+            <div><dt>Decision rule, set before the test</dt><dd>Keep the interactive graph if completion is at least 10 points higher and write-ins drop by no more than 5 points. Otherwise switch to the text version, since it's simpler to build and maintain.</dd></div>
+            <div><dt>Next test in the backlog</dt><dd>Whether asking for a prediction before the 500-round simulation improves the stopping-early insight, compared with showing the simulation first.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section id="roadmap" class="folder c4" aria-labelledby="roadmap-h">
+    <div class="wrap">
+      <h2 class="tab" id="roadmap-h">Roadmap: now, next, later</h2>
+      <div class="panel stack-y">
+        <div class="block">
+          <p>The classroom unit comes first because every other version reuses it.</p>
+        </div>
+        <div class="roadmap">
+          <div class="lane">
+            <h3>Now</h3>
+            <p class="when">Dec 2026 to Feb 2027</p>
+            <ul>
+              <li class="core"><span class="flag">Everything else reuses this</span><span class="item">Classroom unit, 9 lessons</span><span class="note-line">Lessons 3 to 9 and student editions</span></li>
+              <li><span class="item">Desmos Notebook lesson</span><span class="note-line">Online async version</span></li>
+              <li><span class="item">AMATYC proposal</span><span class="note-line">Submit by Feb 15, 2027</span></li>
+              <li><span class="item">Articulate teacher PD course</span><span class="note-line">Rise and Storyline, built in a free trial</span></li>
+            </ul>
+          </div>
+          <div class="lane">
+            <h3>Next</h3>
+            <p class="when">Mar to Aug 2027</p>
+            <ul>
+              <li><span class="item">Teacher feedback round</span><span class="note-line">Interviews from the research plan</span></li>
+              <li><span class="item">Reflection A/B test</span><span class="note-line">Needs several real sections</span></li>
+              <li><span class="item">Delightex CoBlocks sample</span><span class="note-line">Free tier, grades 6 to 8</span></li>
+              <li><span class="item">Coding extensions</span><span class="note-line">Scratch and Python, optional</span></li>
+            </ul>
+          </div>
+          <div class="lane">
+            <h3>Later</h3>
+            <p class="when">Sep 2027 onward</p>
+            <ul>
+              <li><span class="item">NCTM session</span><span class="note-line">Oct 27 to 30, 2027, if accepted</span></li>
+              <li><span class="item">AMATYC session</span><span class="note-line">Nov 2027, if accepted</span></li>
+              <li><span class="item">Notebook as a GitHub site</span><span class="note-line">Real embeds to show Desmos</span></li>
+              <li><span class="item">NCSM proposal</span><span class="note-line">Call likely early Dec 2027</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3>Why this order</h3>
+          <ol>
+            <li><strong>Classroom unit first.</strong> Lessons 1 and 2 are drafted. Finishing lessons 3 to 9 gives every later version tested content to reuse.</li>
+            <li><strong>Notebook alongside it.</strong> The AMATYC proposal is due Feb 15, 2027 and needs a working async lesson to describe.</li>
+            <li><strong>Articulate in its fixed window.</strong> The free trial runs from Dec 21 into early January, so I'm using it to build a teacher PD course on facilitating High Low.</li>
+            <li><strong>Feedback and testing next.</strong> The research round and the A/B test need lessons teachers can actually run, so they wait until the unit is complete.</li>
+            <li><strong>Programming add-ons after the core.</strong> The Delightex sample and coding extensions are optional, so they follow once the probability lessons are stable.</li>
+            <li><strong>Sharing last.</strong> Conference sessions and the GitHub site share what has been tested, so they come after the feedback round.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Delivery plan -->
+  <section id="build" class="folder c7" aria-labelledby="build-h">
+    <div class="wrap">
+      <h2 class="tab" id="build-h">How I planned the build</h2>
+      <div class="panel stack-y">
+        <div class="block">
+          <p>I track High Low on a Jira board the way I'd run a content team. Lanternfold Learning is the practice studio name on the board; the High Low work tracked there is real.</p>
+          <ul>
+            <li><strong>One epic per product:</strong> the classroom unit, the teacher PD course and the Desmos Notebook lessons, each with a "done when" line.</li>
+            <li><strong>Stories for each lesson, quiz and deliverable,</strong> with sub-tasks by role: Writer, SME, Art and Design, Engineering, Accessibility and Editorial.</li>
+            <li><strong>A review workflow:</strong> Draft, Paused, In Progress, SME Review, Accessibility Check, Final Review, Done. Accessibility is its own step, so it can't get squeezed in at the end.</li>
+            <li><strong>A Paused column, on purpose:</strong> when priorities shift, I set work aside there instead of letting it stall in In Progress. Right now the Articulate build comes first because its free trial ends in early January, so some items planned for this sprint may be paused until it's done.</li>
+            <li><strong>Two-week sprints</strong> planned through March 2027.</li>
+          </ul>
+        </div>
+        <div class="shots">
+          <figure class="shot">
+            <a href="assets/case-study/jira-board.png"><img src="assets/case-study/jira-board.webp" width="1527" height="776" loading="lazy" alt="Jira board for the current sprint, Sprint 2: High Low and Who Pays First, with columns Draft, Paused, In Progress, SME Review, Accessibility Check, Final Review and Done. Cards for High Low lessons, quizzes and Notebook lessons sit in Draft, In Progress and SME Review, and the teacher PD course is in Final Review."></a>
+            <figcaption>The sprint board, with each lesson moving through review toward Done.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/case-study/jira-epic.png"><img src="assets/case-study/jira-epic.webp" width="1265" height="741" loading="lazy" alt="The High Low Classroom Unit epic. Its description lists the scope (9 one-day lessons, 3 quizzes, 4 optional coding extensions), the lesson structure, the unit rules and a done-when line. Below it, child work items for lessons and quizzes show their review status."></a>
+            <figcaption>The classroom unit epic, with its scope, a "done when" line and its lesson and quiz stories.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/case-study/jira-story.png"><img src="assets/case-study/jira-story.webp" width="1265" height="592" loading="lazy" alt="The story for High Low Unit Lesson 1, in SME Review, with six sub-tasks: Writer, Math SME, Art and Design, Engineering, Accessibility and Editorial, each with its own status."></a>
+            <figcaption>One lesson story, split into sub-tasks by who does each part.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research" class="folder c5" aria-labelledby="research-h">
+    <div class="wrap">
+      <h2 class="tab" id="research-h">Teacher research plan</h2>
+      <div class="panel stack-y">
+        <div class="callout">
+          <p class="big-label">Can teachers run lessons 1 and 2 as written?</p>
+          <p>And what would stop them from going on to lesson 3? That's the one question for the first round. No interviews have been run yet; this is the plan.</p>
+        </div>
+
+        <div class="block">
+          <h3>Who and how</h3>
+          <ul>
+            <li><strong>Teachers:</strong> 6 to 8 middle school math teachers who use Amplify Desmos Classroom, including some whose classes don't meet every day.</li>
+            <li><strong>Instructors:</strong> 2 or 3 community college instructors who teach online, to check the Notebook version.</li>
+            <li><strong>Session:</strong> the teacher runs or reviews lesson 1, then joins a 30-minute interview within a week, while the lesson is fresh.</li>
+            <li><strong>Privacy:</strong> no student names or student work are collected. Teachers describe what they saw in their own words.</li>
+          </ul>
+        </div>
+
+        <div class="block">
+          <h3>Interview guide</h3>
+          <p>Questions ask about what happened, not what teachers think they would do, since past behavior predicts reuse better than opinions.</p>
+        </div>
+        <details>
+          <summary>All 10 questions</summary>
+          <ol>
+            <li><strong>Context:</strong> Tell me about this class. How did you teach probability last year, and what worked?</li>
+            <li><strong>Prep:</strong> Walk me through getting ready for lesson 1. What did you print or set up, and how long did it take?</li>
+            <li><strong>Prep:</strong> Was there a moment in the teacher edition where you weren't sure what to do?</li>
+            <li><strong>In class:</strong> Where did students get stuck first? What did you say to get them moving?</li>
+            <li><strong>In class:</strong> Did the lesson fit in the class day? What did you cut, skip or stretch?</li>
+            <li><strong>In class:</strong> How did pairs handle dealing and calling? Did anyone argue about the rules?</li>
+            <li><strong>Access:</strong> Did any student have trouble reading the screens, telling the decks apart, or using the printed pages?</li>
+            <li><strong>Results:</strong> What did students say when the simulation results came up? Did anything surprise them?</li>
+            <li><strong>Reuse:</strong> Do you plan to run lesson 2? What would make that harder?</li>
+            <li><strong>Close:</strong> If you could change one thing before a colleague uses this, what would it be?</li>
+          </ol>
+        </details>
+
+        <div class="block">
+          <h3>How feedback gets sorted</h3>
+          <p>Each comment becomes one note tagged three ways: where it happened (lesson and screen), what kind it is, and who said it (middle school or community college). Then I group notes into themes and count how many teachers raised each theme, not how many times it came up.</p>
+        </div>
+        <div class="tbl-wrap">
+          <table class="stack">
+            <thead><tr><th scope="col">Tag</th><th scope="col">Meaning</th><th scope="col">What usually happens next</th></tr></thead>
+            <tbody>
+              <tr><td data-l="Tag"><strong>Bug</strong></td><td data-l="Meaning">Something is broken or wrong</td><td data-l="Next">Fix before the next class uses it</td></tr>
+              <tr><td data-l="Tag"><strong>Confusing</strong></td><td data-l="Meaning">Teacher or students misread a step</td><td data-l="Next">Rewrite the step, then recheck with the next teacher</td></tr>
+              <tr><td data-l="Tag"><strong>Missing</strong></td><td data-l="Meaning">Something needed to run the lesson isn't there</td><td data-l="Next">Add to the teacher edition or printables</td></tr>
+              <tr><td data-l="Tag"><strong>Request</strong></td><td data-l="Meaning">A new feature or extra material</td><td data-l="Next">Goes on the backlog and is scored</td></tr>
+              <tr><td data-l="Tag"><strong>Works well</strong></td><td data-l="Meaning">Something to keep</td><td data-l="Next">Protect it from later changes</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="block">
+          <h3>Rules for acting on themes</h3>
+          <ul>
+            <li>A bug or confusion raised by 3 or more teachers moves to Now on the roadmap.</li>
+            <li>A request moves up only if it ties to decision accuracy or teacher reuse. Otherwise it stays on the backlog.</li>
+            <li>Themes are scored on reach (how many teachers) against effort, and the top ones become Jira stories linked to the spec.</li>
+            <li>Every teacher gets a one-page summary of what changed because of the round.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related -->
+  <section id="related" class="folder c6" aria-labelledby="related-h">
+    <div class="wrap">
+      <h2 class="tab" id="related-h">See High Low itself</h2>
+      <div class="panel">
+        <ul class="links">
+          <li><a href="https://chelsyschnabel.github.io/HighLow/">High Low website</a><span>Rules, versions and teacher files</span></li>
+          <li><a href="https://github.com/chelsyschnabel/HighLow">High Low repository</a><span>Python, R and probability versions on GitHub</span></li>
+          <li><a href="https://scratch.mit.edu/projects/1394284908">Play High Low in Scratch</a><span>The online version</span></li>
+          <li><a href="files/Schnabel_Learning_Product_Sample.pdf">Learning Product Sample (PDF)</a><span>Two learning products I managed end to end</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><p>High Low is my own work. Last updated December 2026. Headings are set in Architects Daughter and text in Atkinson Hyperlegible Next, a typeface designed for readers with low vision. Built by hand in HTML and CSS and hosted on GitHub Pages.</p></div>
+</footer>
+
+<script src="case-study.js"></script>
+</body>
+</html>
