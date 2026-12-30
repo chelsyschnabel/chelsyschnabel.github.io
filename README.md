@@ -20,6 +20,11 @@ To watch a build, or to rerun one, open the **Actions** tab. A build takes about
 - `files/`: downloadable files (High Low teacher edition and card decks, and the MATH 252 course plan).
 - `files/learning-product-sample/`: the Quarto source for the Learning Product Sample (see its README). Edit `product-sample.qmd` and push; the workflow builds `files/Schnabel_Learning_Product_Sample.pdf` and the page images in `assets/sample/`. Those two are build output, so they are not stored in the repo.
 - `.github/workflows/deploy.yml`: the build-and-publish workflow.
+- `teaching-high-low.html`: Teaching High Low case study page
+- `who-pays-first.html`: Who Pays First? case study page
+- `course-page.css`: Small add-on styles for the Who Pays First and Teaching High Low case study pages (video, screenshot pairs, to-do notes), Loads after your style.css and case-study.css, which it reuses.
+- `assets/high-low-pd/`: 4 screenshots, .webp for the page and .png for the full-size click, walkthrough MP4 and captions being added
+- `assets/cob-scenario/`: 4 screenshots, same pattern as high-low-pd, walkthrough MP4 and captions being added
 
 ## Adding a work sample
 
