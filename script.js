@@ -4,7 +4,7 @@
   var levelRank = { Expert: 0, Intermediate: 1, Beginner: 2 };
   var levelDots = { Expert: "●●●", Intermediate: "●●○", Beginner: "●○○" };
   var groups = [
-    ["Instructional and curriculum tools", [["Canvas","Expert"],["Desmos Classroom","Expert"],["GeoGebra","Expert"],["LaTeX / MathType","Expert"],["Desmos Calculators","Intermediate"],["Blackboard Learn","Intermediate"],["Nearpod","Intermediate"],["EdPuzzle","Intermediate"],["Quality Matters","Intermediate"],["Turnitin","Beginner"],["Articulate Rise","Intermediate"],["Articulate Storyline","Intermediate"]]],
+    ["Instructional and curriculum tools", [["Canvas","Expert"],["Desmos Classroom","Expert"],["GeoGebra","Expert"],["LaTeX / MathType","Expert"],["Desmos Calculators","Intermediate"],["Blackboard Learn","Intermediate"],["Nearpod","Intermediate"],["EdPuzzle","Intermediate"],["Quality Matters","Intermediate"],["Articulate Rise","Intermediate"],["Articulate Storyline","Intermediate"],["Turnitin","Beginner"]]],
     ["Content and media production", [["Canva","Expert"],["DaVinci Resolve","Expert"],["OBS Studio","Expert"],["Meld Studio","Expert"],["Figma","Intermediate"],["Camtasia","Intermediate"],["Adobe Creative Cloud","Beginner"]]],
     ["Collaboration and project management", [["Google Workspace","Expert"],["Microsoft Office 365","Expert"],["Notion","Intermediate"],["Jira","Intermediate"],["Slack","Intermediate"],["Zoom","Intermediate"],["Google Meet","Intermediate"]]],
     ["Programming and development", [["R","Intermediate"],["Python","Intermediate"],["HTML / CSS","Intermediate"],["Node.js","Beginner"],["Webhook integrations","Beginner"],["Pipedream","Beginner"],["Google Apps Script","Beginner"]]],
